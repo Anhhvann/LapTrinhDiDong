@@ -1,0 +1,29 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Buoi6" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/orange_500</item>
+        <item name="colorPrimaryDark">@color/orange_700</item>
+        <item name="colorAccent">@color/orange_600</item>
+    </style>
+
+    <style name="Theme.Buoi6" parent="Base.Theme.Buoi6" />
+    
+    <!-- Category Button Styles -->
+    <style name="CategorySelected">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:background">@drawable/bg_button_orange</item>
+        <item name="android:textColor">@android:color/white</item>
+        <item name="android:paddingHorizontal">16dp</item>
+        <item name="android:layout_marginEnd">8dp</item>
+    </style>
+    
+    <style name="CategoryNormal">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:background">@drawable/bg_card</item>
+        <item name="android:textColor">@color/gray_700</item>
+        <item name="android:paddingHorizontal">16dp</item>
+        <item name="android:layout_marginEnd">8dp</item>
+    </style>
+</resources>
